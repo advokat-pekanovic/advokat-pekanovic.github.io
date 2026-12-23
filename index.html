@@ -20,10 +20,18 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
+<link rel="preload" href="/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/eb-garamond-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'EB Garamond';font-weight:400;font-style:italic;font-display:swap;src:url(/fonts/eb-garamond-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/eb-garamond-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'EB Garamond';font-weight:400;font-style:italic;font-display:swap;src:url(/fonts/eb-garamond-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
 body{margin:0;background:#fff}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
@@ -63,7 +71,7 @@ h1,h2,h3{text-wrap:balance}
 <div><p style="margin: 0; max-width: 560px; font-family: 'EB Garamond', serif; font-weight: 400; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.2">Zastupanje pred svim sudovima i organima.</p>
 <p style="margin: 20px 0 0; font-size: 17px; color: #444">Venac Stepe Stepanovića 1/A, Sombor</p></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center">
-<a href="#kontakt" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; background: #0a0a0a; color: #ffffff; text-decoration: none; font-size: 15px; letter-spacing: 0.04em">Kontaktirajte advokata
+<a href="#kontakt" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; background: #0a0a0a; color: #ffffff; text-decoration: none; font-size: 15px; letter-spacing: 0.04em">Kontakt
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 <a href="tel:+381614202644" style="display: inline-flex; align-items: center; min-height: 52px; text-decoration: none; font-size: 18px; font-weight: 500">061/420-2644</a>
 </div>
@@ -127,7 +135,7 @@ h1,h2,h3{text-wrap:balance}
 <div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 64px; display: flex; flex-wrap: wrap; gap: 48px 80px">
 <div style="flex: 1 1 420px; min-width: 0">
 <h2 style="margin: 0 0 24px; font-family: 'EB Garamond', serif; font-weight: 400; font-size: clamp(44px, 6vw, 72px); line-height: 1">Kontakt</h2>
-<p style="margin: 0; max-width: 460px; font-size: 19px; color: #d4d4d4">Pozovite ili pišite da zakažete sastanak. O naknadi se dogovaramo lično, u kancelariji.</p>
+<p style="margin: 0; max-width: 460px; font-size: 19px; color: #d4d4d4">Sastanci se zakazuju telefonom ili e-poštom. Naknada se dogovara lično, u kancelariji.</p>
 </div>
 <dl style="flex: 1 1 360px; min-width: 0; margin: 0; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 24px">
 <div style="border-top: 1px solid #555; padding-top: 16px"><dt style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #a3a3a3">Telefon</dt><dd style="margin: 4px 0 0; font-size: 22px; overflow-wrap: anywhere"><a href="tel:+381614202644" style="display: inline-block; padding: 6px 0; color: #ffffff; text-decoration: none">061/420-2644</a><br><a href="tel:+381644390647" style="display: inline-block; padding: 6px 0; color: #ffffff; text-decoration: none">064/439-0647</a></dd></div>
@@ -137,13 +145,15 @@ h1,h2,h3{text-wrap:balance}
 </dl>
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 80px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
-<iframe title="Google Maps — Venac Stepe Stepanovića 1/A, Sombor" src="https://www.google.com/maps?q=Venac%20Stepe%20Stepanovi%C4%87a%201a%2C%20Sombor%2C%20Srbija&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width: 100%; aspect-ratio: 21 / 8; min-height: 280px; border: 0; filter: grayscale(1) contrast(1.05); display: block"></iframe>
+<div id="mapa" data-src="https://www.google.com/maps?q=Venac%20Stepe%20Stepanovi%C4%87a%201a%2C%20Sombor%2C%20Srbija&amp;z=16&amp;output=embed" data-title="Google Maps — Venac Stepe Stepanovića 1/A, Sombor" style="width: 100%; box-sizing: border-box; min-height: 260px; border: 1px solid #333; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 32px 20px; text-align: center"><button type="button" id="mapa-btn" style="min-height: 52px; padding: 0 28px; border: 0; background: #ffffff; color: #0a0a0a; font: 500 15px Inter, sans-serif; letter-spacing: 0.04em; cursor: pointer">Prikaži mapu</button><span style="font-size: 14px; color: #a3a3a3; max-width: 420px">Mapa se učitava sa servera kompanije Google tek kada kliknete.</span></div>
 <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Venac%20Stepe%20Stepanovi%C4%87a%201%2FA%2C%20Sombor" style="display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 28px; border: 1px solid #ffffff; color: #ffffff; text-decoration: none; font-size: 15px; letter-spacing: 0.04em">Otvori rutu
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
 </div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px 32px; display: flex; flex-wrap: wrap; gap: 0 32px; justify-content: space-between; align-items: center; font-size: 13px; color: #a3a3a3; border-top: 1px solid #333"><span style="padding: 12px 0">© 2026 Advokatska kancelarija Pekanović</span><a href="https://milan-i-arci.github.io/" style="padding: 12px 0; color: #a3a3a3; text-decoration: none">Izrada sajta: <span style="color: #ffffff; text-decoration: underline; text-underline-offset: 3px">Milan i Arči</span></a></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 40px; font-size: 13px; color: #a3a3a3"><p style="margin: 0 0 8px">Podaci na sajtu su informativni i ne predstavljaju pravni savet.</p><details><summary style="cursor: pointer; padding: 10px 0">Zaštita podataka</summary><p style="margin: 4px 0 0; max-width: 720px">Sajt ne koristi kolačiće, analitiku ni kontakt forme. Sajt se nalazi na servisu GitHub Pages, koji iz bezbednosnih razloga može da beleži IP adrese posetilaca. Google mapa se učitava samo ako kliknete na „Prikaži mapu“; tada Google dobija podatke o vašoj poseti.</p></details></div>
 </section>
 
 </div>
+<script>document.getElementById('mapa-btn').addEventListener('click',function(){var d=document.getElementById('mapa'),f=document.createElement('iframe');f.src=d.dataset.src;f.title=d.dataset.title;f.referrerPolicy='no-referrer-when-downgrade';f.style.cssText='width:100%;aspect-ratio:21/8;min-height:280px;border:0;display:block;filter:grayscale(1) contrast(1.05)';d.replaceWith(f);f.focus();});</script>
 </body>
 </html>
